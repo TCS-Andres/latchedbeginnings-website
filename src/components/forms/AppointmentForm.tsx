@@ -8,6 +8,45 @@ import { trackEvent } from "@/lib/track";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
+const PROVIDER_REFERRAL = "Referred by a doctor or provider";
+
+// Follow-up question shown once a referral source is picked. Provider referrals
+// must name the provider; every other follow-up is optional.
+const REFERRAL_FOLLOW_UP: Record<
+  string,
+  { label: string; placeholder: string; required?: boolean }
+> = {
+  [PROVIDER_REFERRAL]: {
+    label: "Provider or practice name",
+    placeholder: "e.g. Dr. Smith, ABC Pediatrics",
+    required: true,
+  },
+  "Referred by a friend or family": {
+    label: "Who can we thank?",
+    placeholder: "Their name",
+  },
+  "Social media: Instagram": {
+    label: "Which account or post?",
+    placeholder: "e.g. @latchedbeginnings",
+  },
+  "Social media: Facebook": {
+    label: "Which page or group?",
+    placeholder: "e.g. a local moms group",
+  },
+  "Social media: TikTok": {
+    label: "Which account or post?",
+    placeholder: "e.g. an account name",
+  },
+  "Social media: Other": {
+    label: "Which platform or account?",
+    placeholder: "e.g. YouTube, Pinterest",
+  },
+  Other: {
+    label: "Where did you hear about us?",
+    placeholder: "A few words is perfect",
+  },
+};
+
 const inputClass =
   "w-full rounded-2xl border border-blush-200 bg-white px-4 py-3 text-charcoal placeholder:text-stone/55 transition-colors focus:border-coral focus:outline-none focus:ring-2 focus:ring-coral/25";
 
@@ -23,6 +62,8 @@ const WEB3FORMS_ACCESS_KEY =
 export function AppointmentForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const [heardAbout, setHeardAbout] = useState("");
+  const followUp = REFERRAL_FOLLOW_UP[heardAbout];
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -42,6 +83,14 @@ export function AppointmentForm() {
     if (!name || !phone || !email) {
       setStatus("error");
       setError("Please add your name, phone, and email.");
+      return;
+    }
+
+    const referralDetail = (fd.get("referralDetail") ?? "").toString().trim();
+    if (heardAbout === PROVIDER_REFERRAL && !referralDetail) {
+      setStatus("error");
+      setError("Please share the name of the provider who referred you.");
+      form.querySelector<HTMLInputElement>("#referralDetail")?.focus();
       return;
     }
 
@@ -69,11 +118,13 @@ export function AppointmentForm() {
             (fd.get("reason") ?? "").toString().trim() || "Not provided",
           preferred_contact:
             (fd.get("contactMethod") ?? "").toString().trim() || "No preference",
-          heard_about_us:
-            (fd.get("heardAbout") ?? "").toString().trim() || "Not provided",
+          heard_about_us: heardAbout || "Not provided",
           referring_provider:
-            (fd.get("referringProvider") ?? "").toString().trim() ||
-            "Not provided",
+            heardAbout === PROVIDER_REFERRAL ? referralDetail : "Not provided",
+          referral_detail:
+            heardAbout !== PROVIDER_REFERRAL && referralDetail
+              ? referralDetail
+              : "Not provided",
           newsletter_opt_in: fd.get("newsletter") ? "Yes" : "No",
           additional_notes:
             (fd.get("message") ?? "").toString().trim() || "Not provided",
@@ -86,6 +137,7 @@ export function AppointmentForm() {
         );
       }
       form.reset();
+      setHeardAbout("");
       trackEvent("appointment_request");
       setStatus("success");
     } catch (err) {
@@ -298,14 +350,15 @@ export function AppointmentForm() {
               htmlFor="heardAbout"
               className="mb-1.5 block text-sm font-medium text-charcoal"
             >
-              How did you hear about us?{" "}
+              Who referred you, or how did you hear about us?{" "}
               <span className="font-normal text-stone">(optional)</span>
             </label>
             <div className="relative">
               <select
                 id="heardAbout"
                 name="heardAbout"
-                defaultValue=""
+                value={heardAbout}
+                onChange={(e) => setHeardAbout(e.target.value)}
                 className={selectClass}
               >
                 <option value="">Select one</option>
@@ -315,8 +368,14 @@ export function AppointmentForm() {
                 <option value="Referred by a doctor or provider">
                   Referred by a doctor or provider
                 </option>
-                <option value="Instagram">Instagram</option>
-                <option value="Facebook">Facebook</option>
+                <optgroup label="Social media">
+                  <option value="Social media: Instagram">Instagram</option>
+                  <option value="Social media: Facebook">Facebook</option>
+                  <option value="Social media: TikTok">TikTok</option>
+                  <option value="Social media: Other">
+                    Other social media
+                  </option>
+                </optgroup>
                 <option value="Google search">Google search</option>
                 <option value="Local magazine">Local magazine</option>
                 <option value="Other">Other</option>
@@ -327,21 +386,29 @@ export function AppointmentForm() {
               />
             </div>
           </div>
-          <div>
-            <label
-              htmlFor="referringProvider"
-              className="mb-1.5 block text-sm font-medium text-charcoal"
-            >
-              Referring provider{" "}
-              <span className="font-normal text-stone">(optional)</span>
-            </label>
-            <input
-              id="referringProvider"
-              name="referringProvider"
-              placeholder="e.g. Dr. Smith, ABC Pediatrics"
-              className={inputClass}
-            />
-          </div>
+          {followUp ? (
+            <div>
+              <label
+                htmlFor="referralDetail"
+                className="mb-1.5 block text-sm font-medium text-charcoal"
+              >
+                {followUp.label}{" "}
+                {followUp.required ? (
+                  <span className="text-coral">*</span>
+                ) : (
+                  <span className="font-normal text-stone">(optional)</span>
+                )}
+              </label>
+              <input
+                key={heardAbout}
+                id="referralDetail"
+                name="referralDetail"
+                required={followUp.required}
+                placeholder={followUp.placeholder}
+                className={inputClass}
+              />
+            </div>
+          ) : null}
         </div>
 
         <div>
