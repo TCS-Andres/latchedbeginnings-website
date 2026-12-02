@@ -5,6 +5,7 @@ import { CalendarCheck, Check, ChevronDown, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { site } from "@/lib/site";
 import { trackEvent } from "@/lib/track";
+import { visitSourceFields } from "@/lib/visit-source";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -128,6 +129,7 @@ export function AppointmentForm() {
           newsletter_opt_in: fd.get("newsletter") ? "Yes" : "No",
           additional_notes:
             (fd.get("message") ?? "").toString().trim() || "Not provided",
+          ...visitSourceFields(),
         }),
       });
       const json = await res.json().catch(() => ({}));

@@ -9,6 +9,7 @@ import { HideOnRoutes } from "@/components/layout/HideOnRoutes";
 import { Preloader } from "@/components/layout/Preloader";
 import { ChatAgent } from "@/components/global/ChatAgent";
 import { Analytics } from "@/components/analytics/Analytics";
+import { VisitSourceRecorder } from "@/components/analytics/VisitSourceRecorder";
 import { site } from "@/lib/site";
 
 const gelasio = Gelasio({
@@ -115,6 +116,7 @@ export default function RootLayout({
         <Footer />
         <ChatAgent />
         <Analytics />
+        <VisitSourceRecorder />
         {/* UserWay accessibility widget (same account as the prior site). */}
         <Script
           src="https://cdn.userway.org/widget.js"

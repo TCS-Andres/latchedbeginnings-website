@@ -13,6 +13,7 @@ import {
 } from "@/lib/agent/config";
 import { parseEscalate, scrubDashes, splitBubbles } from "@/lib/agent/format";
 import { cn } from "@/lib/cn";
+import { visitSourceFields } from "@/lib/visit-source";
 
 type TextPart = { type: string; text?: string };
 
@@ -162,6 +163,7 @@ export function ChatAgent() {
           best_time: formTime.trim() || "Not provided",
           source: "Website chat callback (Mabel)",
           locale,
+          ...visitSourceFields(),
         }),
       });
       const data = (await res.json().catch(() => ({}))) as { success?: boolean };
