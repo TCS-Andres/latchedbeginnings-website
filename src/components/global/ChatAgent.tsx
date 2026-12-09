@@ -111,9 +111,15 @@ export function ChatAgent() {
     lastAssistant ? messageText(lastAssistant.parts) : "",
   );
 
-  useEffect(() => {
-    if (escalation.isEscalation && status === "ready") setShowForm(true);
-  }, [escalation.isEscalation, status]);
+  // Open the callback form when a handoff reply finishes. State is adjusted
+  // during render rather than in an effect, and only on the false-to-true
+  // change, so a visitor who closes the form is not shown it again.
+  const handoffReady = escalation.isEscalation && status === "ready";
+  const [prevHandoffReady, setPrevHandoffReady] = useState(false);
+  if (handoffReady !== prevHandoffReady) {
+    setPrevHandoffReady(handoffReady);
+    if (handoffReady) setShowForm(true);
+  }
 
   const showTyping = holding || status === "submitted";
 
