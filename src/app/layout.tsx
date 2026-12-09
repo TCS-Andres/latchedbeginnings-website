@@ -11,6 +11,7 @@ import { ChatAgent } from "@/components/global/ChatAgent";
 import { Analytics } from "@/components/analytics/Analytics";
 import { VisitSourceRecorder } from "@/components/analytics/VisitSourceRecorder";
 import { site } from "@/lib/site";
+import { services } from "@/lib/content/services";
 
 const gelasio = Gelasio({
   variable: "--font-gelasio",
@@ -109,8 +110,16 @@ export default function RootLayout({
         <Preloader />
         <Header />
         <main className="flex-1">{children}</main>
-        {/* The workshop page closes with its own registration CTA. */}
-        <HideOnRoutes routes={["/workshop"]}>
+        {/*
+          The workshop page closes with its own registration CTA, and each
+          service page renders the split variant of this banner itself.
+        */}
+        <HideOnRoutes
+          routes={[
+            "/workshop",
+            ...services.map((s) => `/services/${s.slug}`),
+          ]}
+        >
           <CtaBanner />
         </HideOnRoutes>
         <Footer />

@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Section } from "@/components/ui/Section";
-import { Container } from "@/components/ui/Container";
-import { Faq } from "@/components/ui/Faq";
 import { ServiceHero } from "@/components/sections/ServiceHero";
 import { ScopeCards } from "@/components/sections/ScopeCards";
 import { PingPong } from "@/components/sections/PingPong";
+import { StepsSection } from "@/components/sections/StepsSection";
+import { ServiceFaq } from "@/components/sections/ServiceFaq";
 import { ChecklistCta } from "@/components/sections/ChecklistCta";
 import { RelatedServices } from "@/components/sections/RelatedServices";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Steps } from "@/components/home/Steps";
+import { CtaBanner } from "@/components/layout/CtaBanner";
 import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import {
   services,
@@ -73,33 +73,36 @@ export default async function ServicePage({
         cards={service.scope.cards}
       />
 
-      {service.sections.map((section, i) => (
-        <PingPong
-          key={section.heading}
-          section={section}
-          reverse={i % 2 === 1}
-          tone={i % 2 === 0 ? "white" : "blush"}
-        />
-      ))}
+      {service.sections.map((section, i) => {
+        // Soft blush bands alternate with white for a steady rhythm.
+        const tone = i % 2 === 1 ? "white" : i % 4 === 0 ? "blush" : "blush-soft";
+        return section.layout === "steps" ? (
+          <StepsSection
+            key={section.heading}
+            section={section}
+            index={i}
+            tone={tone}
+          />
+        ) : (
+          <PingPong
+            key={section.heading}
+            section={section}
+            index={i}
+            reverse={i % 2 === 1}
+            tone={tone}
+          />
+        );
+      })}
 
       {/* FAQ (SEO enhancement, with FAQ schema) */}
-      <Section tone="white">
-        <Container size="wide">
-          <div className="mb-10 text-center">
-            <p className="eyebrow mb-3">Questions, Answered</p>
-            <h2 className="text-[2.15rem] leading-[1.12] sm:text-[2.5rem]">
-              Frequently Asked Questions
-            </h2>
-          </div>
-          <Faq items={service.faqs} />
-        </Container>
-      </Section>
+      <ServiceFaq items={service.faqs} />
 
       <RelatedServices services={getRelatedServices(service)} />
 
       <Testimonials />
-      <Steps />
+      <Steps variant="timeline" />
       <ChecklistCta />
+      <CtaBanner variant="split" />
     </>
   );
 }

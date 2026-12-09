@@ -29,6 +29,12 @@ export type ServiceSection = {
   image: string;
   imageSlot: string;
   imageShape?: "rounded" | "arch" | "soft";
+  /**
+   * Presentation only. "split" (default) renders the alternating image and
+   * text row. "steps" renders the bullets as a numbered "what to expect"
+   * sequence, for sections whose bullets happen in order.
+   */
+  layout?: "split" | "steps";
 };
 
 export type Service = {
@@ -168,6 +174,7 @@ export const services: Service[] = [
         ],
         image: `${SERVICE_IMG}/newborn-care.jpg`,
         imageSlot: "Team member holding a newborn in the office",
+        layout: "steps",
       },
       {
         eyebrow: "Honest Recommendations",
@@ -325,6 +332,7 @@ export const services: Service[] = [
         ],
         image: `${SERVICE_IMG}/value-2.jpg`,
         imageSlot: "Parent cradling a newborn",
+        layout: "steps",
       },
       {
         eyebrow: "Why the CO2 Laser",
