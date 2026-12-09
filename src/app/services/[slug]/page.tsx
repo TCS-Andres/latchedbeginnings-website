@@ -7,10 +7,15 @@ import { ServiceHero } from "@/components/sections/ServiceHero";
 import { ScopeCards } from "@/components/sections/ScopeCards";
 import { PingPong } from "@/components/sections/PingPong";
 import { ChecklistCta } from "@/components/sections/ChecklistCta";
+import { RelatedServices } from "@/components/sections/RelatedServices";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Steps } from "@/components/home/Steps";
 import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { services, getService } from "@/lib/content/services";
+import {
+  services,
+  getService,
+  getRelatedServices,
+} from "@/lib/content/services";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -89,6 +94,8 @@ export default async function ServicePage({
           <Faq items={service.faqs} />
         </Container>
       </Section>
+
+      <RelatedServices services={getRelatedServices(service)} />
 
       <Testimonials />
       <Steps />

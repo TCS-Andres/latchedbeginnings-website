@@ -89,12 +89,17 @@ export const mainNav: NavItem[] = [
   {
     label: "Services",
     href: "/services",
+    // Journey order. Keep in sync with footerNav.services and src/lib/content/services.ts.
     children: [
       {
-        label: "CO2 Laser Tongue-Tie Release",
+        label: "Tongue & Lip Tie Evaluation",
+        href: "/services/consultations",
+      },
+      {
+        label: "Tongue Tie Release",
         href: "/services/co2-laser-tongue-tie-release",
       },
-      { label: "1-on-1 Consultations", href: "/services/consultations" },
+      { label: "Lip Tie Release", href: "/services/lip-tie-release" },
       { label: "Post-Op Care", href: "/services/post-op-care" },
     ],
   },
@@ -133,10 +138,14 @@ export const footerNav = {
   ],
   services: [
     {
-      label: "CO2 Laser Tongue-Tie Release",
+      label: "Tongue & Lip Tie Evaluation",
+      href: "/services/consultations",
+    },
+    {
+      label: "Tongue Tie Release",
       href: "/services/co2-laser-tongue-tie-release",
     },
-    { label: "1-on-1 Consultations", href: "/services/consultations" },
+    { label: "Lip Tie Release", href: "/services/lip-tie-release" },
     { label: "Post-Op Care", href: "/services/post-op-care" },
   ],
   legal: [
