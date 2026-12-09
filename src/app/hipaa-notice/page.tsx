@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "HIPAA Notice of Privacy Practices",
   description:
-    "How Latched Beginnings may use and disclose your protected health information, and the rights you have under HIPAA, at our Austin, TX dental and lactation practice.",
+    "How Latched Beginnings may use and disclose your protected health information, and the rights you have under HIPAA, at our Austin, TX dental practice.",
   alternates: { canonical: "/hipaa-notice" },
 };
 

@@ -19,7 +19,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Dr. Kacie Culotta",
   description:
-    "Meet Dr. Kacie Culotta, the only Austin TX dentist who is also a certified lactation counselor, and the whole-baby philosophy behind Latched Beginnings' gentle tongue-tie and lactation care.",
+    "Meet Dr. Kacie Culotta, the only Austin TX dentist who is also a certified lactation counselor, and the whole-baby philosophy behind Latched Beginnings' gentle tongue and lip tie care.",
   alternates: { canonical: "/about" },
 };
 

@@ -14,7 +14,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact & Appointments",
   description:
-    "Contact Latched Beginnings in Austin, TX to schedule a gentle tongue-tie consultation with Dr. Kacie Culotta. Call, email, or book your 1-on-1 visit today.",
+    "Contact Latched Beginnings in Austin, TX to schedule a tongue and lip tie evaluation with Dr. Kacie Culotta. Call, email, or book online today.",
   alternates: { canonical: "/contact" },
 };
 

@@ -23,9 +23,9 @@ export function CtaBanner() {
               Healthy Beginnings Start With One Gentle Conversation
             </h2>
             <p className="mt-5 text-base leading-relaxed text-white/90 sm:text-lg">
-              Book a 1-on-1 consultation with Dr. Kacie Culotta. We will listen,
-              evaluate your baby with care, and help you decide the right next
-              step. No pressure, ever.
+              Book an evaluation with Dr. Kacie Culotta. We will listen, look at
+              your baby&apos;s feeding and oral function with care, and help you
+              decide the right next step. No pressure, ever.
             </p>
             <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Button href={site.bookingUrl} variant="white" size="lg">

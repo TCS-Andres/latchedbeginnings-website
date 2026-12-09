@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "The terms and conditions governing your use of the Latched Beginnings website, including our medical disclaimer, for our dental and lactation practice in Austin, TX.",
+    "The terms and conditions governing your use of the Latched Beginnings website, including our medical disclaimer, for our dental practice in Austin, TX.",
   alternates: { canonical: "/terms-and-conditions" },
 };
 

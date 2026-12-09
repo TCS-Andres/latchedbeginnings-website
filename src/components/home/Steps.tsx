@@ -18,7 +18,7 @@ const steps = [
   {
     n: "03",
     title: "Start the Journey",
-    body: "Whether it is a release, lactation support, or simple reassurance, we guide you toward happy, healthy feeding.",
+    body: "Whether it is a release, gentle aftercare, or simple reassurance, we guide you toward happy, healthy feeding.",
   },
 ];
 

@@ -25,9 +25,9 @@ export function Hero() {
             Healthy Beginnings That Last a Lifetime
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">
-            We help your baby thrive with gentle, effective tongue-tie and
-            lip-tie releases, compassionate lactation support, and a team that
-            truly listens. Personalized, whole-baby care for happy feeding and
+            We help your baby thrive with thorough tongue-tie and lip-tie
+            evaluations, gentle laser releases, and a team that truly
+            listens. Personalized, whole-baby care for happy feeding and
             healthy growth.
           </p>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">

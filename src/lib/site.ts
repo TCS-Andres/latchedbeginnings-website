@@ -9,7 +9,7 @@ export const site = {
   legalName: "Latched Beginnings",
   tagline: "Healthy Beginnings That Last a Lifetime",
   description:
-    "Latched Beginnings is a dedicated dental and lactation practice in Austin, TX. Dr. Kacie Culotta, DMD offers gentle CO2 laser tongue-tie, lip-tie, and buccal-tie releases paired with lactation counseling and whole-baby feeding support.",
+    "Latched Beginnings is an Austin, TX dental practice for infant tongue and lip ties. Dr. Kacie Culotta, DMD, a certified lactation counselor, offers thorough evaluations and gentle CO2 laser tongue-tie, lip-tie, and buccal-tie releases.",
   url: "https://latchedbeginnings.com",
   locale: "en_US",
 

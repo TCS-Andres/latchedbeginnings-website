@@ -15,9 +15,9 @@ export function Footer() {
           <div className="max-w-sm">
             <Logo />
             <p className="mt-5 text-sm leading-relaxed text-stone">
-              A dedicated dental and lactation practice in Austin, TX. We
-              offer gentle tongue-tie, lip-tie, and buccal-tie releases and
-              whole-baby feeding support, led by Dr. Kacie Culotta, DMD.
+              An Austin, TX dental practice for infant tongue and lip ties. We
+              offer thorough evaluations and gentle tongue-tie, lip-tie, and
+              buccal-tie releases, led by Dr. Kacie Culotta, DMD.
             </p>
             <div className="mt-6 flex items-center gap-3">
               <a

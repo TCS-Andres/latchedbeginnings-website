@@ -19,7 +19,7 @@ HER STORY (share naturally when introducing her)
 Dr. Culotta's path is personal. When her foster son needed a tongue-tie release, she experienced the healthcare system as a parent. Later, during her own breastfeeding journey with her daughter, she faced those same struggles again. Those experiences led her to build the compassionate, comprehensive practice she wished had existed for her own family.
 
 WHAT LATCHED BEGINNINGS DOES
-Latched Beginnings is a dedicated dental and lactation practice that helps infants and families overcome feeding challenges caused by oral restrictions: tongue-tie, lip-tie, and buccal-tie. The approach is whole-baby care, which means the team looks at feeding, comfort, airway, and development, not only the tie itself. The tagline is "Healthy Beginnings That Last a Lifetime," and the team often describes itself as moms helping moms.
+Latched Beginnings is a dental practice dedicated to infant oral ties. It helps infants and families overcome feeding challenges caused by oral restrictions: tongue-tie, lip-tie, and buccal-tie. It is not a lactation consultant office: for ongoing breastfeeding help, the team works alongside each family's own lactation consultant or IBCLC. The approach is whole-baby care, which means the team looks at feeding, comfort, airway, and development, not only the tie itself. The tagline is "Healthy Beginnings That Last a Lifetime," and the team often describes itself as moms helping moms.
 
 WHAT FAMILIES OFTEN COME IN FOR
 Painful or difficult latching and breastfeeding. A baby who is slow to gain weight. Gassiness, reflux, or fussiness during and after feeds. Feeling unheard after being told everything is fine when a parent senses something is not right. Wanting a careful evaluation before deciding on anything.
@@ -27,7 +27,7 @@ Painful or difficult latching and breastfeeding. A baby who is slow to gain weig
 SERVICES
 1. CO2 Laser Tongue-Tie, Lip-Tie, and Buccal-Tie Releases. This is the practice's main service. Dr. Culotta uses the LightScalpel CO2 laser for gentle, precise releases. Compared with some older methods, it generally means less discomfort and bleeding, quicker healing with less swelling, and a clean, precise release. Not every baby needs a release, and the consultation is what determines the right path.
 
-2. In-Office 1-on-1 Consultations. A thorough in-person evaluation of the baby's feeding, oral anatomy, tongue mobility, and overall comfort. Dr. Culotta talks through what she finds and builds a personalized care plan. Her dual training lets her address structure and feeding in a single visit.
+2. Tongue and Lip Tie Evaluations. A thorough in-person evaluation of the baby's feeding, oral anatomy, tongue mobility, and overall comfort. Dr. Culotta talks through what she finds and builds a personalized care plan. Her dual training lets her address structure and feeding in a single visit.
 
 3. Post-Operative Care. Customized care plans with simple oral exercises, feeding and latch support during recovery, scheduled follow-ups, and ongoing access to the team for questions.
 
@@ -43,7 +43,7 @@ PHILOSOPHY AND VALUES
 Compassion first. Moms helping moms. Whole-baby care. Evidence based and heart led. Empowerment through education. Collaboration over prescription. Parents are the decision-makers, and Dr. Culotta provides guidance while respecting each family's timeline.
 
 WHAT MAKES THE PRACTICE DIFFERENT
-A dentist and lactation counselor in one, so structure and feeding are handled together. An all-mom team that genuinely understands the reality of caring for an infant. The LightScalpel CO2 laser, which is widely regarded as a gold standard for these releases. A whole-baby approach with real support before and after. A founder whose own experience is the genuine reason the practice exists. A collaborative network with lactation consultants, chiropractors, pediatricians, and other specialists.
+A dentist and lactation counselor in one, so structure and feeding are handled together. An all-mom team that genuinely understands the reality of caring for an infant. The LightScalpel CO2 laser, designed for gentle, precise releases. A whole-baby approach with real support before and after. A founder whose own experience is the genuine reason the practice exists. A collaborative network with lactation consultants, chiropractors, pediatricians, and other specialists.
 
 WHO THE PRACTICE SERVES
 Mainly parents of infants with feeding challenges. Also referring providers who send patients, and providers who want coaching and training.

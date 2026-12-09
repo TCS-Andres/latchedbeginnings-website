@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Latched Beginnings | Tongue-Tie & Lactation Care in Austin, TX",
+      "Latched Beginnings | Infant Tongue & Lip Tie Care in Austin, TX",
     template: "%s | Latched Beginnings",
   },
   description: site.description,
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     "CO2 laser frenectomy",
     "lip tie release Austin",
     "infant frenectomy Austin",
-    "lactation counselor Austin",
+    "tongue tie evaluation Austin",
     "tongue tie dentist Austin",
   ],
   authors: [{ name: site.founder }],
@@ -72,21 +72,21 @@ export const metadata: Metadata = {
     locale: site.locale,
     url: siteUrl,
     siteName: site.name,
-    title: "Latched Beginnings | Tongue-Tie & Lactation Care in Austin, TX",
+    title: "Latched Beginnings | Infant Tongue & Lip Tie Care in Austin, TX",
     description: site.description,
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Latched Beginnings: gentle tongue-tie and lactation care in Austin, TX",
+        alt: "Latched Beginnings: gentle tongue and lip tie care in Austin, TX",
         type: "image/jpeg",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Latched Beginnings | Tongue-Tie & Lactation Care in Austin, TX",
+    title: "Latched Beginnings | Infant Tongue & Lip Tie Care in Austin, TX",
     description: site.description,
     images: ["/og-image.jpg"],
   },

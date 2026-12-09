@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how Latched Beginnings, a dental and lactation practice in Austin, TX, collects, uses, and protects your information when you visit our website or contact us.",
+    "Learn how Latched Beginnings, a dental practice in Austin, TX, collects, uses, and protects your information when you visit our website or contact us.",
   alternates: { canonical: "/privacy-policy" },
   robots: { index: true, follow: true },
 };
